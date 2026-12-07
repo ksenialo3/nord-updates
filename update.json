@@ -1,7 +1,7 @@
 {
   "versionCode": 2,
   "versionName": "1.1",
-  "downloadUrl": "https://github.com/ksenialo3/nord-updates/releases/download/v1.1/Nord_1.1_wrong_signature.apk",
-  "sha256": "9335febb01c6892feb844e18d1506465685ce375f3fffab483e2264312e6b134",
-  "changelog": "Проверка защиты от подмены обновления."
+  "downloadUrl": "https://github.com/ksenialo3/nord-updates/releases/download/v1.1/Nord_1.1.apk",
+  "sha256": "49907e3676e5ea76ff425760da60a4b2a5fb5ed44217f7fdc3c3c4bb542837ed",
+  "changelog": "Добавлено постоянное уведомление о ближайшей заявке.\nДобавлен виджет с заявками и цитатами.\nУлучшена работа со временем.\nДобавлено удаление заявок смахиванием с подтверждением.\nУлучшен интерфейс создания заявок.\nДобавлена система обновлений.\nДобавлено резервное копирование перед обновлением."
 }
